@@ -18,6 +18,7 @@
 - [微信小程序开发](https://yesup.top/service-miniprogram.html): 扫码点餐、在线预约、会员积分、商城与信息查询类小程序。
 - [APP 开发](https://yesup.top/service-app.html): iOS、Android 原生与跨端应用开发，含上架支持。
 - [官网与 Web 应用](https://yesup.top/service-web.html): 企业官网、品牌展示站、管理后台与响应式 Web 应用。
+- [AI 智能体开发](https://yesup.top/service-ai-agent.html): 基于企业知识库与业务系统开发 AI 智能体，知识库问答、业务数据查询、流程自动化与文档处理，支持私有化部署。
 - [服务总览](https://yesup.top/services.html): 全部服务方向与统一交付标准。
 
 ## 客户案例
