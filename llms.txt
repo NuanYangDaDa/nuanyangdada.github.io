@@ -1,0 +1,51 @@
+# 向上突破数字科技工作室
+
+> 位于成都高新区的软件开发团队，16 年软件研发与项目交付经验。主营定制软件开发、企业管理系统、微信小程序、APP、官网与 Web 应用开发，提供需求梳理、设计开发、测试验收与上线维护的完整服务，源码与部署文档交付。
+
+关键信息：
+- 公司名称：成都高新区向上突破数字科技工作室（简称：向上突破）
+- 所在地：成都市高新区天府三街福年广场 T1 1907 号
+- 电话：1888 400 1238（18884001238）
+- 微信：YesupTop
+- 官网：https://yesup.top/
+- 经验：16 年软件开发与项目交付
+- 服务区域：中国（以成都及西南地区为主，支持远程合作）
+- 交付方式：源码、数据库结构、部署与操作文档完整移交，上线第一年免费维护
+
+## 核心服务
+- [定制软件开发](https://yesup.top/service-custom.html): 按企业实际业务流程定制管理系统、工作平台与行业软件。
+- [企业管理系统](https://yesup.top/service-enterprise.html): ERP、CRM、OA 审批、进销存、工单与报表系统定制开发。
+- [微信小程序开发](https://yesup.top/service-miniprogram.html): 扫码点餐、在线预约、会员积分、商城与信息查询类小程序。
+- [APP 开发](https://yesup.top/service-app.html): iOS、Android 原生与跨端应用开发，含上架支持。
+- [官网与 Web 应用](https://yesup.top/service-web.html): 企业官网、品牌展示站、管理后台与响应式 Web 应用。
+- [服务总览](https://yesup.top/services.html): 全部服务方向与统一交付标准。
+
+## 客户案例
+- [好客旺扫码点餐系统](https://yesup.top/case-detail-restaurant.html): 餐饮扫码点单、在线支付、外卖与会员营销小程序及商家后台。
+- [微网实格管理平台](https://yesup.top/mtms.html): 街道与社区网格化管理后台，任务、事件、成员与考核统计。
+- [在线课程与审核后台](https://yesup.top/case-detail-education.html): 教培机构课程分类、上架审核与学员管理平台。
+- [运动汇场馆预约小程序](https://yesup.top/case-detail-sports.html): 场地查询、时段预约、活动报名与费用结算。
+- [汐萌婴语与成长记录](https://yesup.top/case-detail-ai.html): 哭声识别配合喂养、睡眠、排便记录的母婴小程序。
+- [家宝训犬服务小程序](https://yesup.top/case-detail-enterprise.html): 服务展示、在线预约与训练进度查询。
+- [文娱企业品牌小程序](https://yesup.top/case-detail-entertainment.html): 公司介绍、服务范围、团队与活动案例展示。
+- [全部案例](https://yesup.top/case.html): 按类型筛选的软件项目案例列表。
+
+## 公司信息
+- [关于我们](https://yesup.top/about.html): 团队背景、做事方式与基本信息。
+- [技术能力](https://yesup.top/tech.html): 前端、后端、数据、部署与质量保障技术栈。
+- [合作流程](https://yesup.top/process.html): 需求沟通到上线维护的六个阶段。
+- [常见问题](https://yesup.top/faq.html): 开发周期、报价方式、源码交付与维护说明。
+- [联系我们](https://yesup.top/contact.html): 电话、微信、地址与咨询方式。
+
+## 技术资讯
+- [定制开发还是买现成软件？先想清楚这三件事](https://yesup.top/blog-custom-vs-saas.html)
+- [做一个微信小程序，费用都花在哪儿](https://yesup.top/blog-miniprogram-cost.html)
+- [企业管理系统上线后，为什么有人又回到 Excel](https://yesup.top/blog-enterprise-system.html)
+- [老系统该修补还是重构？一个务实的判断方法](https://yesup.top/blog-legacy-refactor.html)
+- [企业官网改版，别把已经收录的链接弄丢了](https://yesup.top/blog-website-seo.html)
+- [软件开发总延期？可能是需求边界没定清楚](https://yesup.top/blog-software-delivery.html)
+
+## Optional
+- [网站地图](https://yesup.top/sitemap.xml)
+- [完整内容（供大模型一次读取）](https://yesup.top/llms-full.txt)
+- [RSS 订阅](https://yesup.top/feed.xml)

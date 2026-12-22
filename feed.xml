@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>向上突破技术资讯</title>
+  <link>https://yesup.top/blog.html</link>
+  <description>向上突破数字科技工作室的软件开发经验与选型建议</description>
+  <language>zh-CN</language>
+  <lastBuildDate>22 Dec 2026 00:00:00 +0800</lastBuildDate>
+  <item>
+    <title>定制开发还是买现成软件？先想清楚这三件事</title>
+    <link>https://yesup.top/blog-custom-vs-saas.html</link>
+    <guid isPermaLink="true">https://yesup.top/blog-custom-vs-saas.html</guid>
+    <description>通用软件装不下特殊流程时，定制未必更贵；从业务差异、长期成本与数据归属三个角度做判断。</description>
+    <pubDate>18 Nov 2026 00:00:00 +0800</pubDate>
+  </item>
+  <item>
+    <title>做一个微信小程序，费用都花在哪儿</title>
+    <link>https://yesup.top/blog-miniprogram-cost.html</link>
+    <guid isPermaLink="true">https://yesup.top/blog-miniprogram-cost.html</guid>
+    <description>拆开设计、前端、后端、接口与上架各环节，看懂小程序报价的构成，避免只看总价。</description>
+    <pubDate>26 Oct 2026 00:00:00 +0800</pubDate>
+  </item>
+  <item>
+    <title>企业管理系统上线后，为什么有人又回到 Excel</title>
+    <link>https://yesup.top/blog-enterprise-system.html</link>
+    <guid isPermaLink="true">https://yesup.top/blog-enterprise-system.html</guid>
+    <description>系统好不好用，往往不在功能多少，而在流程有没有摸清、权限是否合理、培训是否到位。</description>
+    <pubDate>14 Sep 2026 00:00:00 +0800</pubDate>
+  </item>
+  <item>
+    <title>老系统该修补还是重构？一个务实的判断方法</title>
+    <link>https://yesup.top/blog-legacy-refactor.html</link>
+    <guid isPermaLink="true">https://yesup.top/blog-legacy-refactor.html</guid>
+    <description>从可维护性、故障频率与业务变化速度出发，判断继续修还是重写，避免盲目推倒重来。</description>
+    <pubDate>20 Aug 2026 00:00:00 +0800</pubDate>
+  </item>
+  <item>
+    <title>企业官网改版，别把已经收录的链接弄丢了</title>
+    <link>https://yesup.top/blog-website-seo.html</link>
+    <guid isPermaLink="true">https://yesup.top/blog-website-seo.html</guid>
+    <description>改版时保留 URL 结构、做好 301 跳转与结构化数据，让新站顺利接住旧站的搜索权重。</description>
+    <pubDate>09 Jul 2026 00:00:00 +0800</pubDate>
+  </item>
+  <item>
+    <title>软件开发总延期？可能是需求边界没定清楚</title>
+    <link>https://yesup.top/blog-software-delivery.html</link>
+    <guid isPermaLink="true">https://yesup.top/blog-software-delivery.html</guid>
+    <description>用功能清单、原型确认与阶段验收控制范围，把「差不多」变成可核对的交付标准。</description>
+    <pubDate>15 Jun 2026 00:00:00 +0800</pubDate>
+  </item>
+</channel>
+</rss>
