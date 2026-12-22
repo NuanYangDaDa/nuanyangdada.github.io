@@ -1,426 +1,167 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <title>教培行业小程序案例详情 - 在线教育数字化解决方案 - 向上突破工作室</title>
-    <meta name="SiteName" content="高新区向上突破数字科技工作室">
-    <meta name="Keywords" content="教培行业小程序,在线教育平台,课程预约系统,学习管理系统,教育数字化转型,私域流量运营">
-    <meta name="Description" content="给教培机构做的线上课程系统：前台选课报名与学习进度，后台管课程分类、上架审核与学员信息。">
-    <meta name="format-detection" content="telephone=yes"/>
-    <meta name="renderer" content="webkit">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="author" content="向上突破数字科技工作室">
-    <meta name="robots" content="index, follow">
-    <meta property="og:title" content="教培行业小程序案例详情 - 在线教育数字化解决方案">
-    <meta property="og:description" content="为教育培训机构做的数字化解决方案，实现线上课程预约、报名缴费、学习管理等全流程服务。">
-    <meta property="og:image" content="./static/a4.png">
-    <meta property="og:url" content="https://yesup.top/case-detail-education.html">
-    <meta name="twitter:card" content="summary_large_image">
-    
-    <link rel="stylesheet" href="./static/bootstrap.min.css">
-    <link rel="stylesheet" href="./static/bootstrap(1).min.css">
-    <link rel="stylesheet" href="./static/bootstrap-extend.min.css">
-    <link type="text/css" href="./static/iconfont.css" rel="stylesheet">
-    <link type="text/css" href="./static/animate.css" rel="stylesheet">
-    <link rel="stylesheet" href="./static/swiper.min.css">
-    <link type="text/css" href="./static/global.css" rel="stylesheet">
-    <link type="text/css" href="./static/web-icons.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="./static/Header.css">
-    <link rel="shortcut icon" href="./static/favicon.ico">
-    
-    <script type="text/javascript" src="./static/core.js"></script>
-    <script src="./static/bootstrap.min.js"></script>
-    <script src="./static/wpcf7.js"></script>
-    <script src="./static/lore.js"></script>
-    <script src="./static/swiper.min.js"></script>
-    <script src="./static/common.js"></script>
-    <script src="./static/jquery.scrollbox.js"></script>
-    <script src="./static/inner.js"></script>
-    <script src="./static/jsmodern.min.js"></script>
-    <script src="./static/VideoClass.js"></script>
-    
-    <script>
-        function callphone(){    
-            window.location.href = "tel:18884001238";
-        }
-        
-        function showTrialContact(){
-            if(confirm("感谢您的关注！\n\n请选择联系方式：\n\n• 拨打电话：1888 400 1238\n• 添加微信：YESUPTOP")) {
-                var choice = confirm("请选择联系方式：\n\n点击'确定'拨打电话\n点击'取消'复制微信号");
-                if(choice) {
-                    window.location.href = "tel:18884001238";
-                } else {
-                    var oInput = document.createElement('input');
-                    oInput.value = "YESUPTOP";
-                    document.body.appendChild(oInput);
-                    oInput.select();
-                    document.execCommand("Copy");
-                    oInput.className = 'oInput';
-                    oInput.style.display='none';
-                    alert('您已成功复制客服微信号YESUPTOP，请前往微信添加！');
-                    window.location.href="weixin://";
-                }
-            }
-        }
-        
-        function copyUrl2() {
-            var oInput = document.createElement('input');
-            oInput.value = "YesupTop";
-            document.body.appendChild(oInput);
-            oInput.select();
-            document.execCommand("Copy");
-            oInput.className = 'oInput';
-            oInput.style.display='none';
-            alert('您已成功复制客服微信号YESUPTOP，请前往微信添加！');
-            window.location.href="weixin://";
-        }
-    </script>
-    <link rel="stylesheet" href="./static/enhance.css">
-</head>
-
-<body>
-    <div id="PageHeaderDIV" class="site-page">
-        <div>
-            <header class="header-section touch-top">
-                <div class="header-fixed-box">
-                    <section class="header-section-wrapper wrapper">
-                        <div class="left-header-box">
-                            <div class="header-logo-box">
-                                <a class="wt-logo" href="https://yesup.top" target="_self">
-                                    <img class="yesup-logo" src="./static/cropped-rocket-1-e1697612193232-60x60.png" alt="yesup logo">
-                                </a>
-                                高新区向上突破数字科技工作室
-                            </div>
-                        </div>
-                        <div class="right-login-box">
-                            <div class="header-search">
-                                <form target="_blank" method="get" id="PageSearchForm" action="/Search.aspx">
-                                    <img src="./static/searchicon.png" class="SearchIcon">
-                                    <input type="text" autocomplete="off" placeholder="搜索文档、问题..." id="PageSearchKeyword" name="SearchKeyword">
-                                </form>
-                            </div>
-                            <div class="header-login">
-                                <a class="ContactDemo" href="javascript:showTrialContact()">预约演示</a>
-                            </div>
-                        </div>
-                    </section>
-                </div>
-            </header>
-        </div>
-    </div>
-
-    <div class="wrapper" style="margin-top: 10px;">
-        <div class="main-banner">
-            <div>
-                <div class="Tag">教培行业,在线教育,数字化转型</div>
-                <div class="ClearFloat"></div>
-            </div>
-            <div class="Title">教培行业小程序案例详情</div>
-            <div class="Description" style="width: 600px;">
-                <div>给教培机构做的一套线上课程系统。前台能选课、报名、看学习进度，后台管课程分类、上架审核和学员信息，机构不用再在几个表格之间来回倒。</div>
-            </div>
-            <div class="ControlButton">
-                <a class="btn btn-primary" href="tel:18884001238">预约演示</a>&nbsp;&nbsp;
-                <a class="btn btn-primary btn-outline" onclick="showTrialContact(); return false;" href="#">立即咨询</a>&nbsp;&nbsp;
-            </div>
-            <div data-animate="zoomIn" class="banner animated zoomIn">
-                <img src="./static/a4.png" alt="教培行业小程序界面展示" title="在线教育数字化解决方案">
-            </div>
-        </div>
-    </div>
-
-    <!-- 项目概述 -->
-    <section class="CommonAreaContainer CommonAreaContainerBgColor">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>项目概述</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-6">
-                    <h3>项目背景</h3>
-                    <p>客户是一家有多个校区的教培机构，原来报名、排课、学员信息分散在几个表格里，想收拢到一套系统里管。</p>
-                    
-                    <h3>面临挑战</h3>
-                    <ul>
-                        <li>传统线下报名流程繁琐，效率低下</li>
-                        <li>学员管理分散，缺乏统一平台</li>
-                        <li>课程安排与教师资源调配困难</li>
-                        <li>学习进度跟踪不及时，家长满意度低</li>
-                        <li>获客成本高，缺乏有效的营销工具</li>
-                    </ul>
-                </div>
-                <div class="col-md-6">
-                    <h3>解决方案</h3>
-                    <p>我们为客户开发了一套完整的教培行业数字化管理系统，包含学员端小程序、教师端管理系统、家长端监督平台和机构后台管理系统。</p>
-                    
-                    <h3>核心价值</h3>
-                    <ul>
-                        <li>全流程数字化管理，提升运营效率</li>
-                        <li>私域流量运营，降低获客成本</li>
-                        <li>个性化学习体验，提高学员满意度</li>
-                        <li>数据驱动决策，优化教学质量</li>
-                        <li>多端协同工作，增强服务体验</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 功能特色 -->
-    <section class="CommonAreaContainer">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>功能特色</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-4">
-                    <div class="feature-box" style="text-align: center; padding: 30px; margin-bottom: 30px;">
-                        <h4>在线课程预约</h4>
-                        <p>学员可随时查看课程安排，在线预约试听课程，支持课程取消和改期，提升用户体验。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="feature-box" style="text-align: center; padding: 30px; margin-bottom: 30px;">
-                        <h4>智能报名缴费</h4>
-                        <p>支持多种课程套餐选择，在线支付功能，自动生成电子发票，简化报名流程。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="feature-box" style="text-align: center; padding: 30px; margin-bottom: 30px;">
-                        <h4>学习进度跟踪</h4>
-                        <p>实时记录学员学习进度，生成学习报告，家长可随时了解孩子学习情况。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="feature-box" style="text-align: center; padding: 30px; margin-bottom: 30px;">
-                        <h4>作业管理系统</h4>
-                        <p>支持作业在线提交、教师批改、成绩统计，提高教学效率和质量。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="feature-box" style="text-align: center; padding: 30px; margin-bottom: 30px;">
-                        <h4>私域流量运营</h4>
-                        <p>通过社交分享、拼团优惠、推荐奖励等功能，实现用户裂变式增长。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="feature-box" style="text-align: center; padding: 30px; margin-bottom: 30px;">
-                        <h4>数据分析报表</h4>
-                        <p>提供详细的运营数据分析，包括招生情况、课程热度、教师评价等。</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 系统架构 -->
-    <section class="CommonAreaContainer CommonAreaContainerBgColor">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>系统架构</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="system-item" style="padding: 30px;">
-                        <h4>学员端小程序</h4>
-                        <ul style="text-align: left;">
-                            <li>课程浏览与预约</li>
-                            <li>在线报名缴费</li>
-                            <li>学习进度查看</li>
-                            <li>作业提交</li>
-                            <li>成绩查询</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="system-item" style="padding: 30px;">
-                        <h4>教师端管理</h4>
-                        <ul style="text-align: left;">
-                            <li>课程安排管理</li>
-                            <li>学员信息查看</li>
-                            <li>作业批改</li>
-                            <li>成绩录入</li>
-                            <li>教学反馈</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="system-item" style="padding: 30px;">
-                        <h4>家长端监督</h4>
-                        <ul style="text-align: left;">
-                            <li>学习进度监控</li>
-                            <li>成绩查看</li>
-                            <li>课程评价</li>
-                            <li>缴费记录</li>
-                            <li>家校沟通</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="system-item" style="padding: 30px;">
-                        <h4>机构后台</h4>
-                        <ul style="text-align: left;">
-                            <li>学员管理</li>
-                            <li>教师管理</li>
-                            <li>课程管理</li>
-                            <li>财务管理</li>
-                            <li>数据统计</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 技术特点 -->
-    <section class="CommonAreaContainer">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>技术特点</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-4" style="text-align: center;">
-                    <div class="tech-feature" style="padding: 30px;">
-                        <h4>微服务架构</h4>
-                        <p>采用微服务架构设计，系统模块化程度高，便于维护和扩展，支持高并发访问。</p>
-                    </div>
-                </div>
-                <div class="col-md-4" style="text-align: center;">
-                    <div class="tech-feature" style="padding: 30px;">
-                        <h4>云端部署</h4>
-                        <p>基于云服务器部署，支持弹性扩容，保证系统稳定性和数据安全性。</p>
-                    </div>
-                </div>
-                <div class="col-md-4" style="text-align: center;">
-                    <div class="tech-feature" style="padding: 30px;">
-                        <h4>多端同步</h4>
-                        <p>支持小程序、H5、APP多端数据同步，用户可在不同设备间无缝切换。</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 项目成果 -->
-    <section class="CommonAreaContainer CommonAreaContainerBgColor">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>交付内容</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="result-item">
-                        <h3 style="color: var(--ys-orange); font-size: 48px;">双端</h3>
-                        <p>学员端 + 运营管理后台</p>
-                    </div>
-                </div>
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="result-item">
-                        <h3 style="color: var(--ys-orange); font-size: 48px;">审核</h3>
-                        <p>课程分类、标签与上架审核</p>
-                    </div>
-                </div>
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="result-item">
-                        <h3 style="color: var(--ys-orange); font-size: 48px;">进度</h3>
-                        <p>选课、学习与记录可查</p>
-                    </div>
-                </div>
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="result-item">
-                        <h3 style="color: var(--ys-orange); font-size: 48px;">1 年</h3>
-                        <p>上线免费维护</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-        <!-- 交付说明 -->
-    <section class="CommonAreaContainer CommonAreaContainerBgColor">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>交付时给你的东西</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-6">
-                    <div class="testimonial" style="padding: 30px; background: #fff; border-radius: 10px; margin-bottom: 20px; border: 1px solid var(--ys-line);">
-                        <h5 style="color: var(--ys-ink); font-weight: 800; margin-bottom: 10px;">源码、文档、部署都交清楚</h5>
-                        <p style="color: var(--ys-muted); margin: 0; line-height: 1.85;">不只是给你一个能打开的网址。后台怎么用、服务器怎么部署、代码怎么跑起来，交付时一并说明白，后面换人接手也不抓瞎。</p>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="testimonial" style="padding: 30px; background: #fff; border-radius: 10px; margin-bottom: 20px; border: 1px solid var(--ys-line);">
-                        <h5 style="color: var(--ys-ink); font-weight: 800; margin-bottom: 10px;">上线之后有人管</h5>
-                        <p style="color: var(--ys-muted); margin: 0; line-height: 1.85;">头一年免费维护，工作日电话和远程支持，系统 24 小时监测。业务变了要加功能，还是原来写代码的人来改，不用重新解释一遍需求。</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-<!-- 联系我们 -->
-    <section class="CommonAreaContainer CommonAreaContainerBgColor">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 30px;">
-                <h2>需要教培行业解决方案？</h2>
-                <p>联系我们，获取专业的教育培训数字化服务</p>
-            </div>
-            <div class="ControlButton" style="text-align: center;">
-                <a class="btn btn-primary btn-lg" href="tel:18884001238">立即咨询：1888 400 1238</a>&nbsp;&nbsp;
-                <a class="btn btn-primary btn-outline btn-lg" onclick="showTrialContact(); return false;" href="#">获取解决方案</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- 工具栏 -->
-    <div class="ToolBarBox">
-        <div class="ToolBarItem" id="ToolBarItemPhone" onclick="callphone()">
-            <div class="ToolBarIcon ToolBarIconPhone"></div>
-            <div class="ToolBarText">电话咨询</div>
-        </div>
-        <div class="ToolBarItem" id="ToolBarIconContact" onclick="showTrialContact(); return false;">
-            <div class="ToolBarIcon ToolBarIconContact"></div>
-            <div class="ToolBarText">预约演示</div>
-        </div>
-        <div class="ToolBarItem" id="ToolBarIconWeiXin" onclick="copyUrl2(); return false;">
-            <div class="ToolBarIcon ToolBarIconWeiXin"></div>
-            <div class="ToolBarText">微信咨询</div>
-        </div>
-    </div>
-
-    <footer class="copyright-wrapper">
-        <p>Copyright © 2023 成都高新区向上突破数字科技工作室 版权所有&nbsp;&nbsp;|&nbsp;&nbsp;全国热线：1888 400 1238|&nbsp;&nbsp;网站备案号：蜀ICP备2023028207号-1</p>
-    </footer>
-
-    <script>
-        DomReady(function () {
-            InitiateToolBarBox();
-        });
-    </script>
-
-    <!-- 结构化数据 -->
-    <script type="application/ld+json">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="format-detection" content="telephone=yes">
+<title>在线课程与审核后台 · 教育 · 在线课程平台 · 向上突破</title>
+<meta name="Description" content="为教培机构开发的课程平台与管理后台：课程分类、内容上架审核、学员报名与学习进度记录，教务流程集中管理。">
+<meta name="Keywords" content="教育 · 在线课程平台,软件开发案例,向上突破">
+<meta name="author" content="成都高新区向上突破数字科技工作室">
+<link rel="canonical" href="https://yesup.top/case-detail-education.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="向上突破数字科技工作室">
+<meta property="og:title" content="在线课程与审核后台 · 教育 · 在线课程平台 · 向上突破">
+<meta property="og:description" content="为教培机构开发的课程平台与管理后台：课程分类、内容上架审核、学员报名与学习进度记录，教务流程集中管理。">
+<meta property="og:url" content="https://yesup.top/case-detail-education.html">
+<link rel="shortcut icon" type="image/x-icon" href="./static/favicon.ico">
+<link rel="stylesheet" href="./static/brand.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "name": "教培行业小程序案例详情",
-      "description": "教培行业小程序是向上突破工作室为教育培训机构做的数字化解决方案，实现线上课程预约、报名缴费、学习进度跟踪等全流程管理。",
-      "provider": {
-        "@type": "Organization",
-        "name": "成都高新区向上突破数字科技工作室",
-        "telephone": "18884001238",
-        "url": "https://yesup.top"
+      "@type": "Organization",
+      "name": "成都高新区向上突破数字科技工作室",
+      "alternateName": "向上突破",
+      "url": "https://yesup.top/",
+      "logo": "https://yesup.top/static/cropped-rocket-1-e1697612193232-60x60.png",
+      "telephone": "+86-18884001238",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "天府三街福年广场 T1 1907 号",
+        "addressLocality": "成都市高新区",
+        "addressRegion": "四川",
+        "addressCountry": "CN"
       },
-      "mainEntity": {
-        "@type": "SoftwareApplication",
-        "name": "教培行业管理系统",
-        "applicationCategory": "EducationalApplication",
-        "operatingSystem": "微信小程序",
-        "description": "教育培训机构数字化管理系统，支持课程预约、报名缴费、学习管理、私域流量运营等功能。"
+      "areaServed": "中国",
+      "foundingDate": "2010",
+      "description": "专注软件开发服务的技术团队，16 年研发与项目交付经验，提供定制软件开发、企业管理系统、小程序、APP 与 Web 应用开发。"
+    },
+    {
+      "@type": "WebSite",
+      "name": "向上突破数字科技工作室",
+      "url": "https://yesup.top/",
+      "publisher": {
+        "@id": "https://yesup.top/#organization"
+      },
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "WebPage",
+      "name": "在线课程与审核后台 · 教育 · 在线课程平台 · 向上突破",
+      "description": "为教培机构开发的课程平台与管理后台：课程分类、内容上架审核、学员报名与学习进度记录，教务流程集中管理。",
+      "url": "https://yesup.top/case-detail-education.html",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://yesup.top/#website"
+      },
+      "publisher": {
+        "@id": "https://yesup.top/#organization"
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "当前页",
+          "item": "https://yesup.top/case-detail-education.html"
+        }
+      ]
     }
-    </script>
-    <script src="./static/enhance.js"></script>
+  ]
+}</script>
+</head>
+<body>
+<header class="site-header">
+<div class="wrap header-inner">
+  <a class="logo" href="./index.html" aria-label="向上突破 首页">
+    <img src="./static/cropped-rocket-1-e1697612193232-60x60.png" alt="向上突破">
+    <span class="logo-text"><span class="logo-name">向上突破</span><span class="logo-sub">SOFTWARE DEVELOPMENT · CHENGDU</span></span>
+  </a>
+  <nav class="nav-links" aria-label="主导航"><a href="index.html">首页</a><a href="services.html">服务</a><a href="case.html" class="active">案例</a><a href="about.html">关于我们</a><a href="tech.html">技术能力</a><a href="blog.html">技术资讯</a><a href="faq.html">常见问题</a><a href="contact.html">联系</a></nav>
+  <a class="header-cta" href="./contact.html">免费咨询</a>
+  <button class="menu-btn" aria-label="打开菜单" aria-expanded="false"><span></span><span></span></button>
+</div>
+<nav class="mobile-nav" aria-label="移动导航"><a href="index.html">首页</a><a href="services.html">服务</a><a href="case.html" class="active">案例</a><a href="about.html">关于我们</a><a href="tech.html">技术能力</a><a href="blog.html">技术资讯</a><a href="faq.html">常见问题</a><a href="contact.html">联系</a></nav>
+</header>
+<section class="detail-hero"><div class="wrap">
+  <div class="crumb"><a href="./index.html">首页</a> / <a href="./case.html">案例</a> / 教育 · 在线课程平台</div>
+  <h1>在线课程与审核后台</h1>
+  <p class="lead">给教培机构做的一套线上课程系统。前台学员选课、报名、看学习进度，后台管课程分类、上架审核与学员信息，教务不用再在几个表格之间倒。</p>
+</div></section>
+<section class="detail-body"><div class="wrap two-col">
+  <div>
+    <section><h2>项目背景</h2><p>客户有多个校区，课程、报名与学员信息分散在不同表格里，上架审核靠口头确认，教务统计费时且容易出错。</p></section>
+    <section><h2>要解决什么问题</h2><ul><li>课程分类与上架缺少审核流程，内容更新容易出错</li><li>报名、缴费、学习进度分散记录，查一个学员要翻多处</li><li>多校区数据口径不一致，汇总报表费时</li></ul></section>
+    <section><h2>我们做了什么</h2><ul><li>学员端：课程浏览、分类筛选、报名与学习进度查看</li><li>教务后台：课程分类、标签、内容编辑与上架审核</li><li>学员管理：报名记录、缴费状态与班级分配</li><li>数据统计：按课程、校区与时间维度汇总</li><li>权限分级：总部与校区按角色分配管理范围</li></ul></section>
+    <section><h2>界面展示</h2><div class="detail-figure"><img src="./static/a4.png" alt="在线课程与审核后台 界面" loading="lazy"></div></section>
+    <section><h2>技术实现</h2><p>小程序/ Web 前端 + 服务端 + 管理后台，按角色控制数据可见范围，支持导出对账。</p></section>
+    <section><h2>交付内容</h2><p>学员端、教务后台、服务端源码与部署文档，配套培训与上线后免费维护。</p></section>
+    <section><h2>常见问题</h2><div class="faq-list"><div class="faq-item"><button class="faq-q">能对接已有的报名或财务系统吗？</button><div class="faq-a">可以，需提供接口文档，方案阶段一并评估。</div></div><div class="faq-item"><button class="faq-q">课程视频放在哪里？</button><div class="faq-a">可放在客户自己的云存储或服务器，按实际并发与流量选型。</div></div></div></section>
+  </div>
+  <aside class="detail-sidebar"><div class="side-box">
+    <h3>想做类似的项目？</h3>
+    <p>电话：1888 400 1238</p>
+    <p>微信：YesupTop（点击复制）</p>
+    <p style="cursor:pointer;color:var(--blue)" data-copy="YesupTop">复制微信号 →</p>
+    <a class="btn btn-primary" href="./contact.html">免费咨询需求</a>
+    <a class="btn btn-outline" href="./case.html">返回案例列表</a>
+  </div></aside>
+</div></section>
+<section class="section soft"><div class="wrap">
+  <div class="sec-head reveal"><div class="sec-tag">RELATED SERVICE</div><h2 class="sec-title">相关服务</h2></div>
+  <div class="grid g-2"><div class="card reveal"><h3><a href="./service-custom.html">定制软件开发</a></h3><p>了解我们的定制软件开发能力与服务范围。</p></div><div class="card reveal"><h3><a href="./service-enterprise.html">企业管理系统</a></h3><p>了解我们的企业管理系统能力与服务范围。</p></div></div>
+</div></section>
+<section class="cta-band">
+  <div class="wrap">
+    <div><h2>有软件开发需求，先聊聊</h2><p>说清楚要做什么、给谁用、什么时候上线，我们给出可执行的方案与报价。</p></div>
+    <a class="btn btn-primary btn-lg" href="./contact.html">联系技术顾问</a>
+  </div>
+</section>
+<footer class="site-footer">
+<div class="wrap">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="./index.html"><img src="./static/cropped-rocket-1-e1697612193232-60x60.png" alt="向上突破"><span class="logo-text"><span class="logo-name">向上突破</span><span class="logo-sub">SOFTWARE DEVELOPMENT</span></span></a>
+      <p>位于成都高新区，专注软件开发服务16 年。核心团队来自知名企业，提供定制软件、企业管理系统、小程序、APP 与 Web 应用开发。</p>
+    </div>
+    <div class="footer-col"><h4>服务</h4>
+      <a href="./service-custom.html">定制软件开发</a>
+      <a href="./service-enterprise.html">企业管理系统</a>
+      <a href="./service-miniprogram.html">微信小程序开发</a>
+      <a href="./service-app.html">APP 开发</a>
+      <a href="./service-web.html">官网与 Web 应用</a>
+    </div>
+    <div class="footer-col"><h4>公司</h4>
+      <a href="./case.html">客户案例</a>
+      <a href="./about.html">关于我们</a>
+      <a href="./tech.html">技术能力</a>
+      <a href="./blog.html">技术资讯</a>
+      <a href="./faq.html">常见问题</a>
+    </div>
+    <div class="footer-col"><h4>联系</h4>
+      <a href="tel:18884001238">1888 400 1238</a>
+      <a href="./contact.html">微信：YesupTop</a>
+      <a href="./contact.html">成都市高新区天府三街福年广场 T1 1907 号</a>
+      <a href="./sitemap.xml">网站地图</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>Copyright © 2023 成都高新区向上突破数字科技工作室 版权所有 &nbsp;|&nbsp; <img src="./static/gaba.png" alt="公安备案"><a href="https://beian.mps.gov.cn/#/query/webSearch?code=51012202001829" rel="noreferrer" target="_blank">川公网安备51012202001829</a> &nbsp;|&nbsp; <a href="https://beian.miit.gov.cn/" target="_blank">蜀ICP备15007274号-3</a></div>
+    <div>成都高新区 · 天府三街福年广场 T1 1907</div>
+  </div>
+</div>
+</footer>
+<button class="to-top" aria-label="回到顶部">↑</button>
+<div class="toast" role="status" aria-live="polite"></div>
+<div class="lightbox" role="dialog" aria-label="图片预览"><button class="lightbox-close" aria-label="关闭">×</button><img id="lightboxImg" src="" alt=""></div>
+<script src="./static/brand.js"></script>
 </body>
 </html>

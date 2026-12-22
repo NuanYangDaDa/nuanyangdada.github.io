@@ -1,442 +1,167 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <title>文娱企业宣传小程序案例详情 - 品牌展示数字化解决方案 - 向上突破工作室</title>
-    <meta name="SiteName" content="高新区向上突破数字科技工作室">
-    <meta name="Keywords" content="文娱企业小程序,品牌宣传小程序,企业展示平台,活动预约系统,文化娱乐数字化,品牌营销工具">
-    <meta name="Description" content="给文娱公司做的品牌展示小程序：公司简介、服务范围、团队与活动案例，客户看完可直接咨询。">
-    <meta name="format-detection" content="telephone=yes"/>
-    <meta name="renderer" content="webkit">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="author" content="向上突破数字科技工作室">
-    <meta name="robots" content="index, follow">
-    <meta property="og:title" content="文娱企业宣传小程序案例详情 - 品牌展示数字化解决方案">
-    <meta property="og:description" content="给文娱公司做的品牌展示小程序，把公司介绍、服务范围和活动案例摆清楚。">
-    <meta property="og:image" content="./static/a5.png">
-    <meta property="og:url" content="https://yesup.top/case-detail-entertainment.html">
-    <meta name="twitter:card" content="summary_large_image">
-    
-    <link rel="stylesheet" href="./static/bootstrap.min.css">
-    <link rel="stylesheet" href="./static/bootstrap(1).min.css">
-    <link rel="stylesheet" href="./static/bootstrap-extend.min.css">
-    <link type="text/css" href="./static/iconfont.css" rel="stylesheet">
-    <link type="text/css" href="./static/animate.css" rel="stylesheet">
-    <link rel="stylesheet" href="./static/swiper.min.css">
-    <link type="text/css" href="./static/global.css" rel="stylesheet">
-    <link type="text/css" href="./static/web-icons.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="./static/Header.css">
-    <link rel="shortcut icon" href="./static/favicon.ico">
-    
-    <script type="text/javascript" src="./static/core.js"></script>
-    <script src="./static/bootstrap.min.js"></script>
-    <script src="./static/wpcf7.js"></script>
-    <script src="./static/lore.js"></script>
-    <script src="./static/swiper.min.js"></script>
-    <script src="./static/common.js"></script>
-    <script src="./static/jquery.scrollbox.js"></script>
-    <script src="./static/inner.js"></script>
-    <script src="./static/jsmodern.min.js"></script>
-    <script src="./static/VideoClass.js"></script>
-    
-    <script>
-        function callphone(){    
-            window.location.href = "tel:18884001238";
-        }
-        
-        function showTrialContact(){
-            if(confirm("感谢您的关注！\n\n请选择联系方式：\n\n• 拨打电话：1888 400 1238\n• 添加微信：YESUPTOP")) {
-                var choice = confirm("请选择联系方式：\n\n点击'确定'拨打电话\n点击'取消'复制微信号");
-                if(choice) {
-                    window.location.href = "tel:18884001238";
-                } else {
-                    var oInput = document.createElement('input');
-                    oInput.value = "YESUPTOP";
-                    document.body.appendChild(oInput);
-                    oInput.select();
-                    document.execCommand("Copy");
-                    oInput.className = 'oInput';
-                    oInput.style.display='none';
-                    alert('您已成功复制客服微信号YESUPTOP，请前往微信添加！');
-                    window.location.href="weixin://";
-                }
-            }
-        }
-        
-        function copyUrl2() {
-            var oInput = document.createElement('input');
-            oInput.value = "YesupTop";
-            document.body.appendChild(oInput);
-            oInput.select();
-            document.execCommand("Copy");
-            oInput.className = 'oInput';
-            oInput.style.display='none';
-            alert('您已成功复制客服微信号YESUPTOP，请前往微信添加！');
-            window.location.href="weixin://";
-        }
-    </script>
-    <link rel="stylesheet" href="./static/enhance.css">
-</head>
-
-<body>
-    <div id="PageHeaderDIV" class="site-page">
-        <div>
-            <header class="header-section touch-top">
-                <div class="header-fixed-box">
-                    <section class="header-section-wrapper wrapper">
-                        <div class="left-header-box">
-                            <div class="header-logo-box">
-                                <a class="wt-logo" href="https://yesup.top" target="_self">
-                                    <img class="yesup-logo" src="./static/cropped-rocket-1-e1697612193232-60x60.png" alt="yesup logo">
-                                </a>
-                                高新区向上突破数字科技工作室
-                            </div>
-                        </div>
-                        <div class="right-login-box">
-                            <div class="header-search">
-                                <form target="_blank" method="get" id="PageSearchForm" action="/Search.aspx">
-                                    <img src="./static/searchicon.png" class="SearchIcon">
-                                    <input type="text" autocomplete="off" placeholder="搜索文档、问题..." id="PageSearchKeyword" name="SearchKeyword">
-                                </form>
-                            </div>
-                            <div class="header-login">
-                                <a class="ContactDemo" href="javascript:showTrialContact()">预约演示</a>
-                            </div>
-                        </div>
-                    </section>
-                </div>
-            </header>
-        </div>
-    </div>
-
-    <div class="wrapper" style="margin-top: 10px;">
-        <div class="main-banner">
-            <div>
-                <div class="Tag">文娱企业,品牌宣传,数字化营销</div>
-                <div class="ClearFloat"></div>
-            </div>
-            <div class="Title">文娱企业宣传小程序案例详情</div>
-            <div class="Description" style="width: 600px;">
-                <div>给文娱公司做的品牌展示小程序。公司简介、服务范围、团队和活动案例放进去，等于一部随时能发给客户的电子版册，看到感兴趣的直接点进来联系。</div>
-            </div>
-            <div class="ControlButton">
-                <a class="btn btn-primary" href="tel:18884001238">预约演示</a>&nbsp;&nbsp;
-                <a class="btn btn-primary btn-outline" onclick="showTrialContact(); return false;" href="#">立即咨询</a>&nbsp;&nbsp;
-            </div>
-            <div data-animate="zoomIn" class="banner animated zoomIn">
-                <img src="./static/a5.png" alt="文娱企业宣传小程序界面展示" title="品牌展示数字化解决方案">
-            </div>
-        </div>
-    </div>
-
-    <!-- 项目概述 -->
-    <section class="CommonAreaContainer CommonAreaContainerBgColor">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>项目概述</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-6">
-                    <h3>项目背景</h3>
-                    <p>客户是一家专业的文化娱乐公司，主要从事活动策划、演出经纪、艺人培训等业务。随着移动互联网的发展，客户希望通过数字化手段展示企业实力，提升品牌知名度，拓展业务渠道。</p>
-                    
-                    <h3>业务需求</h3>
-                    <ul>
-                        <li>全面展示企业形象和服务能力</li>
-                        <li>提供便捷的业务咨询和预约功能</li>
-                        <li>展示成功案例，增强客户信任</li>
-                        <li>建立品牌传播渠道，扩大影响力</li>
-                        <li>收集潜在客户信息，促进业务转化</li>
-                    </ul>
-                </div>
-                <div class="col-md-6">
-                    <h3>解决方案</h3>
-                    <p>我们为客户做了一个集品牌展示、业务介绍、案例展示、在线咨询于一体的综合性企业宣传小程序，帮助企业在移动端建立专业形象。</p>
-                    
-                    <h3>核心价值</h3>
-                    <ul>
-                        <li>专业的品牌形象展示平台</li>
-                        <li>高效的客户获取和转化工具</li>
-                        <li>便捷的业务咨询和预约系统</li>
-                        <li>强大的营销推广功能</li>
-                        <li>完善的客户管理体系</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 功能特色 -->
-    <section class="CommonAreaContainer">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>功能特色</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-4">
-                    <div class="feature-box" style="text-align: center; padding: 30px; margin-bottom: 30px;">
-                        <h4>企业形象展示</h4>
-                        <p>精美的首页设计，全面展示企业文化、发展历程、核心优势，树立专业品牌形象。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="feature-box" style="text-align: center; padding: 30px; margin-bottom: 30px;">
-                        <h4>服务项目介绍</h4>
-                        <p>详细介绍各类服务项目，包括活动策划、演出经纪、艺人培训等，突出专业能力。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="feature-box" style="text-align: center; padding: 30px; margin-bottom: 30px;">
-                        <h4>团队实力展示</h4>
-                        <p>展示核心团队成员，包括专业背景、成功案例，增强客户信任度。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="feature-box" style="text-align: center; padding: 30px; margin-bottom: 30px;">
-                        <h4>成功案例展示</h4>
-                        <p>图文并茂展示历史成功案例，包括大型活动、知名客户合作等，提升说服力。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="feature-box" style="text-align: center; padding: 30px; margin-bottom: 30px;">
-                        <h4>在线咨询预约</h4>
-                        <p>提供多种联系方式，支持在线咨询、业务预约，快速响应客户需求。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="feature-box" style="text-align: center; padding: 30px; margin-bottom: 30px;">
-                        <h4>社交分享传播</h4>
-                        <p>支持一键分享到微信群、朋友圈，扩大品牌传播范围，提升知名度。</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 设计亮点 -->
-    <section class="CommonAreaContainer CommonAreaContainerBgColor">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>设计亮点</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-4" style="text-align: center;">
-                    <div class="design-item" style="padding: 30px;">
-                        <h4>视觉设计</h4>
-                        <ul style="text-align: left;">
-                            <li>时尚现代的UI设计风格</li>
-                            <li>符合文娱行业特色的配色</li>
-                            <li>高质量的图片和视频展示</li>
-                            <li>响应式布局适配各种屏幕</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-4" style="text-align: center;">
-                    <div class="design-item" style="padding: 30px;">
-                        <h4>交互体验</h4>
-                        <ul style="text-align: left;">
-                            <li>流畅的页面切换动画</li>
-                            <li>直观的导航和操作流程</li>
-                            <li>快速的页面加载速度</li>
-                            <li>友好的用户反馈机制</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-4" style="text-align: center;">
-                    <div class="design-item" style="padding: 30px;">
-                        <h4>内容策略</h4>
-                        <ul style="text-align: left;">
-                            <li>专业的文案策划</li>
-                            <li>层次分明的信息架构</li>
-                            <li>突出核心竞争优势</li>
-                            <li>强化品牌记忆点</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 技术实现 -->
-    <section class="CommonAreaContainer">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>技术实现</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-6">
-                    <h3>前端技术</h3>
-                    <ul>
-                        <li><strong>微信小程序原生开发</strong> - 保证最佳性能和用户体验</li>
-                        <li><strong>CSS3动画效果</strong> - 丰富的视觉交互体验</li>
-                        <li><strong>响应式设计</strong> - 适配不同设备屏幕</li>
-                        <li><strong>图片懒加载</strong> - 优化页面加载速度</li>
-                        <li><strong>缓存策略</strong> - 提升用户访问体验</li>
-                    </ul>
-                </div>
-                <div class="col-md-6">
-                    <h3>后端支持</h3>
-                    <ul>
-                        <li><strong>内容管理系统</strong> - 方便客户自主更新内容</li>
-                        <li><strong>数据统计分析</strong> - 了解用户访问行为</li>
-                        <li><strong>客户信息收集</strong> - 建立潜在客户数据库</li>
-                        <li><strong>消息推送功能</strong> - 及时通知重要信息</li>
-                        <li><strong>SEO优化</strong> - 提升搜索引擎排名</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 项目成果 -->
-    <section class="CommonAreaContainer CommonAreaContainerBgColor">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>交付内容</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="result-item">
-                        <h3 style="color: var(--ys-orange); font-size: 48px;">展示</h3>
-                        <p>公司介绍与服务范围</p>
-                    </div>
-                </div>
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="result-item">
-                        <h3 style="color: var(--ys-orange); font-size: 48px;">案例</h3>
-                        <p>活动作品与现场图文</p>
-                    </div>
-                </div>
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="result-item">
-                        <h3 style="color: var(--ys-orange); font-size: 48px;">联系</h3>
-                        <p>一键电话与微信咨询</p>
-                    </div>
-                </div>
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="result-item">
-                        <h3 style="color: var(--ys-orange); font-size: 48px;">1 年</h3>
-                        <p>上线免费维护</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 应用场景 -->
-    <section class="CommonAreaContainer">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>适用场景</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-4" style="text-align: center;">
-                    <div class="scenario-item" style="padding: 30px;">
-                        <h4>活动策划公司</h4>
-                        <p>展示策划能力、成功案例，吸引企业客户，提升业务转化率。</p>
-                    </div>
-                </div>
-                <div class="col-md-4" style="text-align: center;">
-                    <div class="scenario-item" style="padding: 30px;">
-                        <h4>演出经纪机构</h4>
-                        <p>展示艺人资源、演出案例，为艺人和客户搭建沟通桥梁。</p>
-                    </div>
-                </div>
-                <div class="col-md-4" style="text-align: center;">
-                    <div class="scenario-item" style="padding: 30px;">
-                        <h4>文化传媒公司</h4>
-                        <p>展示创意作品、服务能力，吸引品牌合作，扩大业务范围。</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-        <!-- 交付说明 -->
-    <section class="CommonAreaContainer CommonAreaContainerBgColor">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>交付时给你的东西</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-6">
-                    <div class="testimonial" style="padding: 30px; background: #fff; border-radius: 10px; margin-bottom: 20px; border: 1px solid var(--ys-line);">
-                        <h5 style="color: var(--ys-ink); font-weight: 800; margin-bottom: 10px;">源码、文档、部署都交清楚</h5>
-                        <p style="color: var(--ys-muted); margin: 0; line-height: 1.85;">不只是给你一个能打开的网址。后台怎么用、服务器怎么部署、代码怎么跑起来，交付时一并说明白，后面换人接手也不抓瞎。</p>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="testimonial" style="padding: 30px; background: #fff; border-radius: 10px; margin-bottom: 20px; border: 1px solid var(--ys-line);">
-                        <h5 style="color: var(--ys-ink); font-weight: 800; margin-bottom: 10px;">上线之后有人管</h5>
-                        <p style="color: var(--ys-muted); margin: 0; line-height: 1.85;">头一年免费维护，工作日电话和远程支持，系统 24 小时监测。业务变了要加功能，还是原来写代码的人来改，不用重新解释一遍需求。</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-<!-- 联系我们 -->
-    <section class="CommonAreaContainer">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 30px;">
-                <h2>需要企业宣传解决方案？</h2>
-                <p>联系我们，获取专业的品牌展示数字化服务</p>
-            </div>
-            <div class="ControlButton" style="text-align: center;">
-                <a class="btn btn-primary btn-lg" href="tel:18884001238">立即咨询：1888 400 1238</a>&nbsp;&nbsp;
-                <a class="btn btn-primary btn-outline btn-lg" onclick="showTrialContact(); return false;" href="#">获取设计方案</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- 工具栏 -->
-    <div class="ToolBarBox">
-        <div class="ToolBarItem" id="ToolBarItemPhone" onclick="callphone()">
-            <div class="ToolBarIcon ToolBarIconPhone"></div>
-            <div class="ToolBarText">电话咨询</div>
-        </div>
-        <div class="ToolBarItem" id="ToolBarIconContact" onclick="showTrialContact(); return false;">
-            <div class="ToolBarIcon ToolBarIconContact"></div>
-            <div class="ToolBarText">预约演示</div>
-        </div>
-        <div class="ToolBarItem" id="ToolBarIconWeiXin" onclick="copyUrl2(); return false;">
-            <div class="ToolBarIcon ToolBarIconWeiXin"></div>
-            <div class="ToolBarText">微信咨询</div>
-        </div>
-    </div>
-
-    <footer class="copyright-wrapper">
-        <p>Copyright © 2023 成都高新区向上突破数字科技工作室 版权所有&nbsp;&nbsp;|&nbsp;&nbsp;全国热线：1888 400 1238|&nbsp;&nbsp;网站备案号：蜀ICP备2023028207号-1</p>
-    </footer>
-
-    <script>
-        DomReady(function () {
-            InitiateToolBarBox();
-        });
-    </script>
-
-    <!-- 结构化数据 -->
-    <script type="application/ld+json">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="format-detection" content="telephone=yes">
+<title>文娱企业品牌小程序 · 文娱 · 品牌展示小程序 · 向上突破</title>
+<meta name="Description" content="为文化娱乐公司开发的品牌展示小程序：公司简介、服务范围、团队与活动案例，支持一键电话与微信咨询。">
+<meta name="Keywords" content="文娱 · 品牌展示小程序,软件开发案例,向上突破">
+<meta name="author" content="成都高新区向上突破数字科技工作室">
+<link rel="canonical" href="https://yesup.top/case-detail-entertainment.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="向上突破数字科技工作室">
+<meta property="og:title" content="文娱企业品牌小程序 · 文娱 · 品牌展示小程序 · 向上突破">
+<meta property="og:description" content="为文化娱乐公司开发的品牌展示小程序：公司简介、服务范围、团队与活动案例，支持一键电话与微信咨询。">
+<meta property="og:url" content="https://yesup.top/case-detail-entertainment.html">
+<link rel="shortcut icon" type="image/x-icon" href="./static/favicon.ico">
+<link rel="stylesheet" href="./static/brand.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "name": "文娱企业宣传小程序案例详情",
-      "description": "给文娱公司做的品牌展示小程序，把公司介绍、服务范围和活动案例摆清楚，客户看完可直接联系。",
-      "provider": {
-        "@type": "Organization",
-        "name": "成都高新区向上突破数字科技工作室",
-        "telephone": "18884001238",
-        "url": "https://yesup.top"
+      "@type": "Organization",
+      "name": "成都高新区向上突破数字科技工作室",
+      "alternateName": "向上突破",
+      "url": "https://yesup.top/",
+      "logo": "https://yesup.top/static/cropped-rocket-1-e1697612193232-60x60.png",
+      "telephone": "+86-18884001238",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "天府三街福年广场 T1 1907 号",
+        "addressLocality": "成都市高新区",
+        "addressRegion": "四川",
+        "addressCountry": "CN"
       },
-      "mainEntity": {
-        "@type": "SoftwareApplication",
-        "name": "文娱企业宣传小程序",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "微信小程序",
-        "description": "文化娱乐企业品牌展示平台，集成公司简介、服务项目、团队介绍、成功案例、活动预约等功能。"
+      "areaServed": "中国",
+      "foundingDate": "2010",
+      "description": "专注软件开发服务的技术团队，16 年研发与项目交付经验，提供定制软件开发、企业管理系统、小程序、APP 与 Web 应用开发。"
+    },
+    {
+      "@type": "WebSite",
+      "name": "向上突破数字科技工作室",
+      "url": "https://yesup.top/",
+      "publisher": {
+        "@id": "https://yesup.top/#organization"
+      },
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "WebPage",
+      "name": "文娱企业品牌小程序 · 文娱 · 品牌展示小程序 · 向上突破",
+      "description": "为文化娱乐公司开发的品牌展示小程序：公司简介、服务范围、团队与活动案例，支持一键电话与微信咨询。",
+      "url": "https://yesup.top/case-detail-entertainment.html",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://yesup.top/#website"
+      },
+      "publisher": {
+        "@id": "https://yesup.top/#organization"
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "当前页",
+          "item": "https://yesup.top/case-detail-entertainment.html"
+        }
+      ]
     }
-    </script>
-    <script src="./static/enhance.js"></script>
+  ]
+}</script>
+</head>
+<body>
+<header class="site-header">
+<div class="wrap header-inner">
+  <a class="logo" href="./index.html" aria-label="向上突破 首页">
+    <img src="./static/cropped-rocket-1-e1697612193232-60x60.png" alt="向上突破">
+    <span class="logo-text"><span class="logo-name">向上突破</span><span class="logo-sub">SOFTWARE DEVELOPMENT · CHENGDU</span></span>
+  </a>
+  <nav class="nav-links" aria-label="主导航"><a href="index.html">首页</a><a href="services.html">服务</a><a href="case.html" class="active">案例</a><a href="about.html">关于我们</a><a href="tech.html">技术能力</a><a href="blog.html">技术资讯</a><a href="faq.html">常见问题</a><a href="contact.html">联系</a></nav>
+  <a class="header-cta" href="./contact.html">免费咨询</a>
+  <button class="menu-btn" aria-label="打开菜单" aria-expanded="false"><span></span><span></span></button>
+</div>
+<nav class="mobile-nav" aria-label="移动导航"><a href="index.html">首页</a><a href="services.html">服务</a><a href="case.html" class="active">案例</a><a href="about.html">关于我们</a><a href="tech.html">技术能力</a><a href="blog.html">技术资讯</a><a href="faq.html">常见问题</a><a href="contact.html">联系</a></nav>
+</header>
+<section class="detail-hero"><div class="wrap">
+  <div class="crumb"><a href="./index.html">首页</a> / <a href="./case.html">案例</a> / 文娱 · 品牌展示小程序</div>
+  <h1>文娱企业品牌小程序</h1>
+  <p class="lead">给文娱公司做的品牌展示小程序。把公司介绍、服务范围、团队和活动案例放进去，等于一部随时能发给客户的电子版册，看完可直接联系。</p>
+</div></section>
+<section class="detail-body"><div class="wrap two-col">
+  <div>
+    <section><h2>项目背景</h2><p>客户跑业务时经常需要发资料，PDF 和图片散在手机里，更新一次要重新群发，客户也很难看到最新的活动案例。</p></section>
+    <section><h2>要解决什么问题</h2><ul><li>介绍资料分散，版本不统一，更新成本高</li><li>案例与活动无法按类别查阅</li><li>客户看完缺少便捷的咨询入口</li></ul></section>
+    <section><h2>我们做了什么</h2><ul><li>公司简介与业务范围结构化展示</li><li>团队介绍与活动案例按类别归档</li><li>图文与视频内容可在后台自行更新</li><li>一键拨号、复制微信与在线留言</li><li>分享转发方便，链接随时是最新版本</li></ul></section>
+    <section><h2>界面展示</h2><div class="detail-figure"><img src="./static/a5.png" alt="文娱企业品牌小程序 界面" loading="lazy"></div></section>
+    <section><h2>技术实现</h2><p>微信小程序前端 + 内容管理后台，图片与视频按云端存储按需加载。</p></section>
+    <section><h2>交付内容</h2><p>小程序、内容管理后台、源码与部署说明，协助提审上线。</p></section>
+    <section><h2>常见问题</h2><div class="faq-list"><div class="faq-item"><button class="faq-q">公司自己能更新案例吗？</button><div class="faq-a">可以，后台提供图文编辑与发布，不需要每次找开发。</div></div><div class="faq-item"><button class="faq-q">需要备案吗？</button><div class="faq-a">按微信平台要求协助完成主体认证与提审，具体材料由客户提供。</div></div></div></section>
+  </div>
+  <aside class="detail-sidebar"><div class="side-box">
+    <h3>想做类似的项目？</h3>
+    <p>电话：1888 400 1238</p>
+    <p>微信：YesupTop（点击复制）</p>
+    <p style="cursor:pointer;color:var(--blue)" data-copy="YesupTop">复制微信号 →</p>
+    <a class="btn btn-primary" href="./contact.html">免费咨询需求</a>
+    <a class="btn btn-outline" href="./case.html">返回案例列表</a>
+  </div></aside>
+</div></section>
+<section class="section soft"><div class="wrap">
+  <div class="sec-head reveal"><div class="sec-tag">RELATED SERVICE</div><h2 class="sec-title">相关服务</h2></div>
+  <div class="grid g-2"><div class="card reveal"><h3><a href="./service-miniprogram.html">微信小程序开发</a></h3><p>了解我们的微信小程序开发能力与服务范围。</p></div><div class="card reveal"><h3><a href="./service-web.html">官网与 Web 应用</a></h3><p>了解我们的官网与 Web 应用能力与服务范围。</p></div></div>
+</div></section>
+<section class="cta-band">
+  <div class="wrap">
+    <div><h2>有软件开发需求，先聊聊</h2><p>说清楚要做什么、给谁用、什么时候上线，我们给出可执行的方案与报价。</p></div>
+    <a class="btn btn-primary btn-lg" href="./contact.html">联系技术顾问</a>
+  </div>
+</section>
+<footer class="site-footer">
+<div class="wrap">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="./index.html"><img src="./static/cropped-rocket-1-e1697612193232-60x60.png" alt="向上突破"><span class="logo-text"><span class="logo-name">向上突破</span><span class="logo-sub">SOFTWARE DEVELOPMENT</span></span></a>
+      <p>位于成都高新区，专注软件开发服务16 年。核心团队来自知名企业，提供定制软件、企业管理系统、小程序、APP 与 Web 应用开发。</p>
+    </div>
+    <div class="footer-col"><h4>服务</h4>
+      <a href="./service-custom.html">定制软件开发</a>
+      <a href="./service-enterprise.html">企业管理系统</a>
+      <a href="./service-miniprogram.html">微信小程序开发</a>
+      <a href="./service-app.html">APP 开发</a>
+      <a href="./service-web.html">官网与 Web 应用</a>
+    </div>
+    <div class="footer-col"><h4>公司</h4>
+      <a href="./case.html">客户案例</a>
+      <a href="./about.html">关于我们</a>
+      <a href="./tech.html">技术能力</a>
+      <a href="./blog.html">技术资讯</a>
+      <a href="./faq.html">常见问题</a>
+    </div>
+    <div class="footer-col"><h4>联系</h4>
+      <a href="tel:18884001238">1888 400 1238</a>
+      <a href="./contact.html">微信：YesupTop</a>
+      <a href="./contact.html">成都市高新区天府三街福年广场 T1 1907 号</a>
+      <a href="./sitemap.xml">网站地图</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>Copyright © 2023 成都高新区向上突破数字科技工作室 版权所有 &nbsp;|&nbsp; <img src="./static/gaba.png" alt="公安备案"><a href="https://beian.mps.gov.cn/#/query/webSearch?code=51012202001829" rel="noreferrer" target="_blank">川公网安备51012202001829</a> &nbsp;|&nbsp; <a href="https://beian.miit.gov.cn/" target="_blank">蜀ICP备15007274号-3</a></div>
+    <div>成都高新区 · 天府三街福年广场 T1 1907</div>
+  </div>
+</div>
+</footer>
+<button class="to-top" aria-label="回到顶部">↑</button>
+<div class="toast" role="status" aria-live="polite"></div>
+<div class="lightbox" role="dialog" aria-label="图片预览"><button class="lightbox-close" aria-label="关闭">×</button><img id="lightboxImg" src="" alt=""></div>
+<script src="./static/brand.js"></script>
 </body>
 </html>

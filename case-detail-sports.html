@@ -1,505 +1,167 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <title>体育及在线预约小程序案例详情 - 场馆预约管理系统 - 向上突破工作室</title>
-    <meta name="SiteName" content="高新区向上突破数字科技工作室">
-    <meta name="Keywords" content="体育场馆预约,在线预约系统,场馆管理平台,运动预约小程序,体育活动组织,场地预订系统">
-    <meta name="Description" content="「运动汇」场馆预约小程序：用户查场地、约时段、报活动，场馆方排期核销，组织者管报名收费。">
-    <meta name="format-detection" content="telephone=yes"/>
-    <meta name="renderer" content="webkit">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="author" content="向上突破数字科技工作室">
-    <meta name="robots" content="index, follow">
-    <meta property="og:title" content="体育及在线预约小程序案例详情 - 场馆预约管理系统">
-    <meta property="og:description" content="专为体育场馆和活动组织做的一套能直接用的系统，支持多角色入驻和全流程管理。">
-    <meta property="og:image" content="./static/a6.png">
-    <meta property="og:url" content="https://yesup.top/case-detail-sports.html">
-    <meta name="twitter:card" content="summary_large_image">
-    
-    <link rel="stylesheet" href="./static/bootstrap.min.css">
-    <link rel="stylesheet" href="./static/bootstrap(1).min.css">
-    <link rel="stylesheet" href="./static/bootstrap-extend.min.css">
-    <link type="text/css" href="./static/iconfont.css" rel="stylesheet">
-    <link type="text/css" href="./static/animate.css" rel="stylesheet">
-    <link rel="stylesheet" href="./static/swiper.min.css">
-    <link type="text/css" href="./static/global.css" rel="stylesheet">
-    <link type="text/css" href="./static/web-icons.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="./static/Header.css">
-    <link rel="shortcut icon" href="./static/favicon.ico">
-    
-    <script type="text/javascript" src="./static/core.js"></script>
-    <script src="./static/bootstrap.min.js"></script>
-    <script src="./static/wpcf7.js"></script>
-    <script src="./static/lore.js"></script>
-    <script src="./static/swiper.min.js"></script>
-    <script src="./static/common.js"></script>
-    <script src="./static/jquery.scrollbox.js"></script>
-    <script src="./static/inner.js"></script>
-    <script src="./static/jsmodern.min.js"></script>
-    <script src="./static/VideoClass.js"></script>
-    
-    <script>
-        function callphone(){    
-            window.location.href = "tel:18884001238";
-        }
-        
-        function showTrialContact(){
-            if(confirm("感谢您的关注！\n\n请选择联系方式：\n\n• 拨打电话：1888 400 1238\n• 添加微信：YESUPTOP")) {
-                var choice = confirm("请选择联系方式：\n\n点击'确定'拨打电话\n点击'取消'复制微信号");
-                if(choice) {
-                    window.location.href = "tel:18884001238";
-                } else {
-                    var oInput = document.createElement('input');
-                    oInput.value = "YESUPTOP";
-                    document.body.appendChild(oInput);
-                    oInput.select();
-                    document.execCommand("Copy");
-                    oInput.className = 'oInput';
-                    oInput.style.display='none';
-                    alert('您已成功复制客服微信号YESUPTOP，请前往微信添加！');
-                    window.location.href="weixin://";
-                }
-            }
-        }
-        
-        function copyUrl2() {
-            var oInput = document.createElement('input');
-            oInput.value = "YesupTop";
-            document.body.appendChild(oInput);
-            oInput.select();
-            document.execCommand("Copy");
-            oInput.className = 'oInput';
-            oInput.style.display='none';
-            alert('您已成功复制客服微信号YESUPTOP，请前往微信添加！');
-            window.location.href="weixin://";
-        }
-    </script>
-    <link rel="stylesheet" href="./static/enhance.css">
-</head>
-
-<body>
-    <div id="PageHeaderDIV" class="site-page">
-        <div>
-            <header class="header-section touch-top">
-                <div class="header-fixed-box">
-                    <section class="header-section-wrapper wrapper">
-                        <div class="left-header-box">
-                            <div class="header-logo-box">
-                                <a class="wt-logo" href="https://yesup.top" target="_self">
-                                    <img class="yesup-logo" src="./static/cropped-rocket-1-e1697612193232-60x60.png" alt="yesup logo">
-                                </a>
-                                高新区向上突破数字科技工作室
-                            </div>
-                        </div>
-                        <div class="right-login-box">
-                            <div class="header-search">
-                                <form target="_blank" method="get" id="PageSearchForm" action="/Search.aspx">
-                                    <img src="./static/searchicon.png" class="SearchIcon">
-                                    <input type="text" autocomplete="off" placeholder="搜索文档、问题..." id="PageSearchKeyword" name="SearchKeyword">
-                                </form>
-                            </div>
-                            <div class="header-login">
-                                <a class="ContactDemo" href="javascript:showTrialContact()">预约演示</a>
-                            </div>
-                        </div>
-                    </section>
-                </div>
-            </header>
-        </div>
-    </div>
-
-    <div class="wrapper" style="margin-top: 10px;">
-        <div class="main-banner">
-            <div>
-                <div class="Tag">体育场馆,在线预约,活动组织</div>
-                <div class="ClearFloat"></div>
-            </div>
-            <div class="Title">体育及在线预约小程序案例详情</div>
-            <div class="Description" style="width: 600px;">
-                <div>「运动汇」场馆预约小程序。用户查场地、约时段、报名活动，场馆方在后台排期和核销，组织者管报名和收费，几方的事在一处对清楚。</div>
-            </div>
-            <div class="ControlButton">
-                <a class="btn btn-primary" href="tel:18884001238">预约演示</a>&nbsp;&nbsp;
-                <a class="btn btn-primary btn-outline" onclick="showTrialContact(); return false;" href="#">立即咨询</a>&nbsp;&nbsp;
-            </div>
-            <div data-animate="zoomIn" class="banner animated zoomIn">
-                <img src="./static/a6.png" alt="体育及在线预约小程序界面展示" title="场馆预约管理系统">
-            </div>
-        </div>
-    </div>
-
-    <!-- 项目概述 -->
-    <section class="CommonAreaContainer CommonAreaContainerBgColor">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>项目概述</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-6">
-                    <h3>项目背景</h3>
-                    <p>随着全民健身意识的提升，体育场馆预约需求日益增长。客户是一家大型体育场馆运营商，管理着多个体育场馆，希望通过数字化手段提升场馆利用率，优化用户体验，增加收入来源。</p>
-                    
-                    <h3>行业痛点</h3>
-                    <ul>
-                        <li>传统电话预约效率低，容易出错</li>
-                        <li>场馆资源利用率不高，空闲时段多</li>
-                        <li>用户预约体验差，流程繁琐</li>
-                        <li>活动组织分散，缺乏统一平台</li>
-                        <li>数据统计困难，决策缺乏依据</li>
-                    </ul>
-                </div>
-                <div class="col-md-6">
-                    <h3>解决方案</h3>
-                    <p>我们为客户开发了一套完整的体育场馆预约管理系统，包含用户端小程序、场馆管理后台、活动组织平台和数据分析系统，实现了多角色协同工作。</p>
-                    
-                    <h3>核心价值</h3>
-                    <ul>
-                        <li>提升场馆利用率和运营效率</li>
-                        <li>优化用户预约体验，增强用户粘性</li>
-                        <li>构建体育活动一整套流程</li>
-                        <li>数据驱动运营决策</li>
-                        <li>创造多元化收入来源</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 功能特色 -->
-    <section class="CommonAreaContainer">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>功能特色</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-4">
-                    <div class="feature-box" style="text-align: center; padding: 30px; margin-bottom: 30px;">
-                        <h4>实时场地预约</h4>
-                        <p>用户可实时查看场地空闲情况，在线预约，支持单次预约和包场预约，预约成功后自动生成二维码。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="feature-box" style="text-align: center; padding: 30px; margin-bottom: 30px;">
-                        <h4>多样化支付方式</h4>
-                        <p>支持微信支付、支付宝、会员卡扣费等多种支付方式，自动生成电子发票。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="feature-box" style="text-align: center; padding: 30px; margin-bottom: 30px;">
-                        <h4>活动发布管理</h4>
-                        <p>俱乐部和个人可发布体育活动，管理报名，收集费用，支持拼团和团购功能。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="feature-box" style="text-align: center; padding: 30px; margin-bottom: 30px;">
-                        <h4>智能排期系统</h4>
-                        <p>场馆方可设置场地开放时间、价格策略，系统自动处理预约冲突和排期优化。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="feature-box" style="text-align: center; padding: 30px; margin-bottom: 30px;">
-                        <h4>会员管理系统</h4>
-                        <p>支持会员卡充值、积分兑换、等级权益，提升用户忠诚度和复购率。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="feature-box" style="text-align: center; padding: 30px; margin-bottom: 30px;">
-                        <h4>数据分析报表</h4>
-                        <p>提供详细的运营数据分析，包括场馆利用率、收入统计、用户行为分析等。</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 多角色系统 -->
-    <section class="CommonAreaContainer CommonAreaContainerBgColor">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>多角色协同系统</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="role-item" style="padding: 30px; background: #f8f9fa; border-radius: 10px; margin-bottom: 20px;">
-                        <h4 style="color: var(--ys-orange);">普通用户</h4>
-                        <ul style="text-align: left;">
-                            <li>浏览场馆信息</li>
-                            <li>在线预约场地</li>
-                            <li>参与体育活动</li>
-                            <li>会员充值消费</li>
-                            <li>评价和反馈</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="role-item" style="padding: 30px; background: #f8f9fa; border-radius: 10px; margin-bottom: 20px;">
-                        <h4 style="color: var(--ys-orange);">活动组织者</h4>
-                        <ul style="text-align: left;">
-                            <li>发布体育活动</li>
-                            <li>管理活动报名</li>
-                            <li>收集活动费用</li>
-                            <li>活动签到管理</li>
-                            <li>活动数据统计</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="role-item" style="padding: 30px; background: #f8f9fa; border-radius: 10px; margin-bottom: 20px;">
-                        <h4 style="color: var(--ys-orange);">俱乐部</h4>
-                        <ul style="text-align: left;">
-                            <li>俱乐部品牌展示</li>
-                            <li>会员招募管理</li>
-                            <li>定期活动组织</li>
-                            <li>教练课程安排</li>
-                            <li>俱乐部收益分成</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="role-item" style="padding: 30px; background: #f8f9fa; border-radius: 10px; margin-bottom: 20px;">
-                        <h4 style="color: var(--ys-orange);">场馆方</h4>
-                        <ul style="text-align: left;">
-                            <li>场地资源管理</li>
-                            <li>价格策略设置</li>
-                            <li>预约订单管理</li>
-                            <li>财务收益统计</li>
-                            <li>运营数据分析</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 技术架构 -->
-    <section class="CommonAreaContainer">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>技术架构</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-4" style="text-align: center;">
-                    <div class="tech-item" style="padding: 30px;">
-                        <h4>前端技术</h4>
-                        <ul style="text-align: left;">
-                            <li>微信小程序原生开发</li>
-                            <li>Vue.js管理后台</li>
-                            <li>响应式UI设计</li>
-                            <li>实时数据更新</li>
-                            <li>离线缓存机制</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-4" style="text-align: center;">
-                    <div class="tech-item" style="padding: 30px;">
-                        <h4>后端技术</h4>
-                        <ul style="text-align: left;">
-                            <li>Node.js + Express框架</li>
-                            <li>MySQL数据库</li>
-                            <li>Redis缓存系统</li>
-                            <li>消息队列处理</li>
-                            <li>定时任务调度</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-4" style="text-align: center;">
-                    <div class="tech-item" style="padding: 30px;">
-                        <h4>核心功能</h4>
-                        <ul style="text-align: left;">
-                            <li>智能排期算法</li>
-                            <li>支付接口集成</li>
-                            <li>消息推送服务</li>
-                            <li>数据统计分析</li>
-                            <li>权限管理系统</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 业务流程 -->
-    <section class="CommonAreaContainer CommonAreaContainerBgColor">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>业务流程</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-6">
-                    <h3>场地预约流程</h3>
-                    <div class="process-steps">
-                        <div class="step-item" style="margin-bottom: 20px;">
-                            <span class="step-number" style="background: #3383FF; color: white; border-radius: 50%; padding: 5px 10px; margin-right: 10px;">1</span>
-                            <span>用户选择场馆和时间</span>
-                        </div>
-                        <div class="step-item" style="margin-bottom: 20px;">
-                            <span class="step-number" style="background: #3383FF; color: white; border-radius: 50%; padding: 5px 10px; margin-right: 10px;">2</span>
-                            <span>查看场地实时状态</span>
-                        </div>
-                        <div class="step-item" style="margin-bottom: 20px;">
-                            <span class="step-number" style="background: #3383FF; color: white; border-radius: 50%; padding: 5px 10px; margin-right: 10px;">3</span>
-                            <span>确认预约信息并支付</span>
-                        </div>
-                        <div class="step-item" style="margin-bottom: 20px;">
-                            <span class="step-number" style="background: #3383FF; color: white; border-radius: 50%; padding: 5px 10px; margin-right: 10px;">4</span>
-                            <span>生成预约二维码</span>
-                        </div>
-                        <div class="step-item" style="margin-bottom: 20px;">
-                            <span class="step-number" style="background: #3383FF; color: white; border-radius: 50%; padding: 5px 10px; margin-right: 10px;">5</span>
-                            <span>到场扫码验证入场</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <h3>活动组织流程</h3>
-                    <div class="process-steps">
-                        <div class="step-item" style="margin-bottom: 20px;">
-                            <span class="step-number" style="background: #28a745; color: white; border-radius: 50%; padding: 5px 10px; margin-right: 10px;">1</span>
-                            <span>组织者发布活动信息</span>
-                        </div>
-                        <div class="step-item" style="margin-bottom: 20px;">
-                            <span class="step-number" style="background: #28a745; color: white; border-radius: 50%; padding: 5px 10px; margin-right: 10px;">2</span>
-                            <span>用户浏览并报名参加</span>
-                        </div>
-                        <div class="step-item" style="margin-bottom: 20px;">
-                            <span class="step-number" style="background: #28a745; color: white; border-radius: 50%; padding: 5px 10px; margin-right: 10px;">3</span>
-                            <span>在线支付活动费用</span>
-                        </div>
-                        <div class="step-item" style="margin-bottom: 20px;">
-                            <span class="step-number" style="background: #28a745; color: white; border-radius: 50%; padding: 5px 10px; margin-right: 10px;">4</span>
-                            <span>活动开始前消息提醒</span>
-                        </div>
-                        <div class="step-item" style="margin-bottom: 20px;">
-                            <span class="step-number" style="background: #28a745; color: white; border-radius: 50%; padding: 5px 10px; margin-right: 10px;">5</span>
-                            <span>现场签到参与活动</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 项目成果 -->
-    <section class="CommonAreaContainer">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>交付内容</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="result-item">
-                        <h3 style="color: var(--ys-orange); font-size: 48px;">预约</h3>
-                        <p>查场地、选时段、在线支付</p>
-                    </div>
-                </div>
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="result-item">
-                        <h3 style="color: var(--ys-orange); font-size: 48px;">活动</h3>
-                        <p>发布、报名与人数管理</p>
-                    </div>
-                </div>
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="result-item">
-                        <h3 style="color: var(--ys-orange); font-size: 48px;">协同</h3>
-                        <p>用户 / 组织者 / 场馆方</p>
-                    </div>
-                </div>
-                <div class="col-md-3" style="text-align: center;">
-                    <div class="result-item">
-                        <h3 style="color: var(--ys-orange); font-size: 48px;">1 年</h3>
-                        <p>上线免费维护</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-        <!-- 交付说明 -->
-    <section class="CommonAreaContainer CommonAreaContainerBgColor">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 50px;">
-                <h2>交付时给你的东西</h2>
-            </div>
-            <div class="row">
-                <div class="col-md-6">
-                    <div class="testimonial" style="padding: 30px; background: #fff; border-radius: 10px; margin-bottom: 20px; border: 1px solid var(--ys-line);">
-                        <h5 style="color: var(--ys-ink); font-weight: 800; margin-bottom: 10px;">源码、文档、部署都交清楚</h5>
-                        <p style="color: var(--ys-muted); margin: 0; line-height: 1.85;">不只是给你一个能打开的网址。后台怎么用、服务器怎么部署、代码怎么跑起来，交付时一并说明白，后面换人接手也不抓瞎。</p>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="testimonial" style="padding: 30px; background: #fff; border-radius: 10px; margin-bottom: 20px; border: 1px solid var(--ys-line);">
-                        <h5 style="color: var(--ys-ink); font-weight: 800; margin-bottom: 10px;">上线之后有人管</h5>
-                        <p style="color: var(--ys-muted); margin: 0; line-height: 1.85;">头一年免费维护，工作日电话和远程支持，系统 24 小时监测。业务变了要加功能，还是原来写代码的人来改，不用重新解释一遍需求。</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-<!-- 联系我们 -->
-    <section class="CommonAreaContainer">
-        <div class="container">
-            <div class="Title" style="text-align: center; margin-bottom: 30px;">
-                <h2>需要体育场馆管理解决方案？</h2>
-                <p>联系我们，获取专业的场馆预约管理系统</p>
-            </div>
-            <div class="ControlButton" style="text-align: center;">
-                <a class="btn btn-primary btn-lg" href="tel:18884001238">立即咨询：1888 400 1238</a>&nbsp;&nbsp;
-                <a class="btn btn-primary btn-outline btn-lg" onclick="showTrialContact(); return false;" href="#">获取系统方案</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- 工具栏 -->
-    <div class="ToolBarBox">
-        <div class="ToolBarItem" id="ToolBarItemPhone" onclick="callphone()">
-            <div class="ToolBarIcon ToolBarIconPhone"></div>
-            <div class="ToolBarText">电话咨询</div>
-        </div>
-        <div class="ToolBarItem" id="ToolBarIconContact" onclick="showTrialContact(); return false;">
-            <div class="ToolBarIcon ToolBarIconContact"></div>
-            <div class="ToolBarText">预约演示</div>
-        </div>
-        <div class="ToolBarItem" id="ToolBarIconWeiXin" onclick="copyUrl2(); return false;">
-            <div class="ToolBarIcon ToolBarIconWeiXin"></div>
-            <div class="ToolBarText">微信咨询</div>
-        </div>
-    </div>
-
-    <footer class="copyright-wrapper">
-        <p>Copyright © 2023 成都高新区向上突破数字科技工作室 版权所有&nbsp;&nbsp;|&nbsp;&nbsp;全国热线：1888 400 1238|&nbsp;&nbsp;网站备案号：蜀ICP备2023028207号-1</p>
-    </footer>
-
-    <script>
-        DomReady(function () {
-            InitiateToolBarBox();
-        });
-    </script>
-
-    <!-- 结构化数据 -->
-    <script type="application/ld+json">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="format-detection" content="telephone=yes">
+<title>运动汇场馆预约小程序 · 生活服务 · 预约小程序 · 向上突破</title>
+<meta name="Description" content="面向体育场馆与活动组织的小程序：场地查询、时段预约、活动报名与费用结算，用户与场馆方两端协同。">
+<meta name="Keywords" content="生活服务 · 预约小程序,软件开发案例,向上突破">
+<meta name="author" content="成都高新区向上突破数字科技工作室">
+<link rel="canonical" href="https://yesup.top/case-detail-sports.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="向上突破数字科技工作室">
+<meta property="og:title" content="运动汇场馆预约小程序 · 生活服务 · 预约小程序 · 向上突破">
+<meta property="og:description" content="面向体育场馆与活动组织的小程序：场地查询、时段预约、活动报名与费用结算，用户与场馆方两端协同。">
+<meta property="og:url" content="https://yesup.top/case-detail-sports.html">
+<link rel="shortcut icon" type="image/x-icon" href="./static/favicon.ico">
+<link rel="stylesheet" href="./static/brand.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "name": "体育及在线预约小程序案例详情",
-      "description": "体育及在线预约小程序是向上突破工作室为体育场馆和活动组织做的一套能直接用的系统，支持多角色入驻和全流程管理。",
-      "provider": {
-        "@type": "Organization",
-        "name": "成都高新区向上突破数字科技工作室",
-        "telephone": "18884001238",
-        "url": "https://yesup.top"
+      "@type": "Organization",
+      "name": "成都高新区向上突破数字科技工作室",
+      "alternateName": "向上突破",
+      "url": "https://yesup.top/",
+      "logo": "https://yesup.top/static/cropped-rocket-1-e1697612193232-60x60.png",
+      "telephone": "+86-18884001238",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "天府三街福年广场 T1 1907 号",
+        "addressLocality": "成都市高新区",
+        "addressRegion": "四川",
+        "addressCountry": "CN"
       },
-      "mainEntity": {
-        "@type": "SoftwareApplication",
-        "name": "体育场馆预约管理系统",
-        "applicationCategory": "SportsApplication",
-        "operatingSystem": "微信小程序",
-        "description": "体育场馆和活动组织一套能直接用的系统，支持场地预约、活动组织、在线支付、数据分析等功能。"
+      "areaServed": "中国",
+      "foundingDate": "2010",
+      "description": "专注软件开发服务的技术团队，16 年研发与项目交付经验，提供定制软件开发、企业管理系统、小程序、APP 与 Web 应用开发。"
+    },
+    {
+      "@type": "WebSite",
+      "name": "向上突破数字科技工作室",
+      "url": "https://yesup.top/",
+      "publisher": {
+        "@id": "https://yesup.top/#organization"
+      },
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "WebPage",
+      "name": "运动汇场馆预约小程序 · 生活服务 · 预约小程序 · 向上突破",
+      "description": "面向体育场馆与活动组织的小程序：场地查询、时段预约、活动报名与费用结算，用户与场馆方两端协同。",
+      "url": "https://yesup.top/case-detail-sports.html",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://yesup.top/#website"
+      },
+      "publisher": {
+        "@id": "https://yesup.top/#organization"
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "当前页",
+          "item": "https://yesup.top/case-detail-sports.html"
+        }
+      ]
     }
-    </script>
-    <script src="./static/enhance.js"></script>
+  ]
+}</script>
+</head>
+<body>
+<header class="site-header">
+<div class="wrap header-inner">
+  <a class="logo" href="./index.html" aria-label="向上突破 首页">
+    <img src="./static/cropped-rocket-1-e1697612193232-60x60.png" alt="向上突破">
+    <span class="logo-text"><span class="logo-name">向上突破</span><span class="logo-sub">SOFTWARE DEVELOPMENT · CHENGDU</span></span>
+  </a>
+  <nav class="nav-links" aria-label="主导航"><a href="index.html">首页</a><a href="services.html">服务</a><a href="case.html" class="active">案例</a><a href="about.html">关于我们</a><a href="tech.html">技术能力</a><a href="blog.html">技术资讯</a><a href="faq.html">常见问题</a><a href="contact.html">联系</a></nav>
+  <a class="header-cta" href="./contact.html">免费咨询</a>
+  <button class="menu-btn" aria-label="打开菜单" aria-expanded="false"><span></span><span></span></button>
+</div>
+<nav class="mobile-nav" aria-label="移动导航"><a href="index.html">首页</a><a href="services.html">服务</a><a href="case.html" class="active">案例</a><a href="about.html">关于我们</a><a href="tech.html">技术能力</a><a href="blog.html">技术资讯</a><a href="faq.html">常见问题</a><a href="contact.html">联系</a></nav>
+</header>
+<section class="detail-hero"><div class="wrap">
+  <div class="crumb"><a href="./index.html">首页</a> / <a href="./case.html">案例</a> / 生活服务 · 预约小程序</div>
+  <h1>运动汇场馆预约小程序</h1>
+  <p class="lead">给体育场馆和活动组织做的小程序。用户查场地、约时段、报活动，场馆方在后台排期和核销，组织者管报名和收费，几方的事在一处对清楚。</p>
+</div></section>
+<section class="detail-body"><div class="wrap two-col">
+  <div>
+    <section><h2>项目背景</h2><p>场馆时段靠电话和微信群登记，重复预约、空档浪费时有发生；活动报名和收款分散，赛前统计人数很费劲。</p></section>
+    <section><h2>要解决什么问题</h2><ul><li>场地时段靠人工记，撞档与空档都难避免</li><li>活动报名、缴费与签到分开做，统计费时</li><li>用户、组织者、场馆方信息不对称</li></ul></section>
+    <section><h2>我们做了什么</h2><ul><li>场地列表与时段余量实时查询</li><li>在线预约与支付，生成核销码到店核验</li><li>活动发布、报名、人数与费用管理</li><li>场馆方后台排期、封锁时段与数据查看</li><li>多角色权限：用户、组织者、场馆运营各自可见</li></ul></section>
+    <section><h2>界面展示</h2><div class="detail-figure"><img src="./static/a6.png" alt="运动汇场馆预约小程序 界面" loading="lazy"></div></section>
+    <section><h2>技术实现</h2><p>微信小程序前端 + 服务端 + 多角色管理后台，对接微信支付与订阅消息。</p></section>
+    <section><h2>交付内容</h2><p>小程序、多角色后台、源码与部署文档，配套培训与免费维护。</p></section>
+    <section><h2>常见问题</h2><div class="faq-list"><div class="faq-item"><button class="faq-q">节假日高峰能扛住吗？</button><div class="faq-a">预约按场地时段加锁，避免超卖；部署资源按实际并发评估配置。</div></div><div class="faq-item"><button class="faq-q">能按小时或按场次收费吗？</button><div class="faq-a">支持在后台按场地配置计价方式与开放时段。</div></div></div></section>
+  </div>
+  <aside class="detail-sidebar"><div class="side-box">
+    <h3>想做类似的项目？</h3>
+    <p>电话：1888 400 1238</p>
+    <p>微信：YesupTop（点击复制）</p>
+    <p style="cursor:pointer;color:var(--blue)" data-copy="YesupTop">复制微信号 →</p>
+    <a class="btn btn-primary" href="./contact.html">免费咨询需求</a>
+    <a class="btn btn-outline" href="./case.html">返回案例列表</a>
+  </div></aside>
+</div></section>
+<section class="section soft"><div class="wrap">
+  <div class="sec-head reveal"><div class="sec-tag">RELATED SERVICE</div><h2 class="sec-title">相关服务</h2></div>
+  <div class="grid g-2"><div class="card reveal"><h3><a href="./service-miniprogram.html">微信小程序开发</a></h3><p>了解我们的微信小程序开发能力与服务范围。</p></div><div class="card reveal"><h3><a href="./service-enterprise.html">企业管理系统</a></h3><p>了解我们的企业管理系统能力与服务范围。</p></div></div>
+</div></section>
+<section class="cta-band">
+  <div class="wrap">
+    <div><h2>有软件开发需求，先聊聊</h2><p>说清楚要做什么、给谁用、什么时候上线，我们给出可执行的方案与报价。</p></div>
+    <a class="btn btn-primary btn-lg" href="./contact.html">联系技术顾问</a>
+  </div>
+</section>
+<footer class="site-footer">
+<div class="wrap">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="./index.html"><img src="./static/cropped-rocket-1-e1697612193232-60x60.png" alt="向上突破"><span class="logo-text"><span class="logo-name">向上突破</span><span class="logo-sub">SOFTWARE DEVELOPMENT</span></span></a>
+      <p>位于成都高新区，专注软件开发服务16 年。核心团队来自知名企业，提供定制软件、企业管理系统、小程序、APP 与 Web 应用开发。</p>
+    </div>
+    <div class="footer-col"><h4>服务</h4>
+      <a href="./service-custom.html">定制软件开发</a>
+      <a href="./service-enterprise.html">企业管理系统</a>
+      <a href="./service-miniprogram.html">微信小程序开发</a>
+      <a href="./service-app.html">APP 开发</a>
+      <a href="./service-web.html">官网与 Web 应用</a>
+    </div>
+    <div class="footer-col"><h4>公司</h4>
+      <a href="./case.html">客户案例</a>
+      <a href="./about.html">关于我们</a>
+      <a href="./tech.html">技术能力</a>
+      <a href="./blog.html">技术资讯</a>
+      <a href="./faq.html">常见问题</a>
+    </div>
+    <div class="footer-col"><h4>联系</h4>
+      <a href="tel:18884001238">1888 400 1238</a>
+      <a href="./contact.html">微信：YesupTop</a>
+      <a href="./contact.html">成都市高新区天府三街福年广场 T1 1907 号</a>
+      <a href="./sitemap.xml">网站地图</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>Copyright © 2023 成都高新区向上突破数字科技工作室 版权所有 &nbsp;|&nbsp; <img src="./static/gaba.png" alt="公安备案"><a href="https://beian.mps.gov.cn/#/query/webSearch?code=51012202001829" rel="noreferrer" target="_blank">川公网安备51012202001829</a> &nbsp;|&nbsp; <a href="https://beian.miit.gov.cn/" target="_blank">蜀ICP备15007274号-3</a></div>
+    <div>成都高新区 · 天府三街福年广场 T1 1907</div>
+  </div>
+</div>
+</footer>
+<button class="to-top" aria-label="回到顶部">↑</button>
+<div class="toast" role="status" aria-live="polite"></div>
+<div class="lightbox" role="dialog" aria-label="图片预览"><button class="lightbox-close" aria-label="关闭">×</button><img id="lightboxImg" src="" alt=""></div>
+<script src="./static/brand.js"></script>
 </body>
 </html>
